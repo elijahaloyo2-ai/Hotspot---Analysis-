@@ -1,3 +1,5 @@
+![System Architecture](assets/architecture.png)
+
 # Spatial Hotspot Analyzer (Getis-Ord Gi*)
 
 An automated spatial autocorrelation and statistical clustering engine built with **GeoPandas**, **NumPy**, and **SciPy**. It computes local **Getis-Ord $Gi^*$ Z-scores** and **two-tailed p-values** across polygon or point geometries using **Queen**, **Rook**, or metric **UTM Distance-Band** spatial weights to classify statistically significant hotspots and coldspots at **90%, 95%, and 99% confidence levels**.
